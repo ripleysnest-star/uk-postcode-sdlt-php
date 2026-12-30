@@ -1,0 +1,15 @@
+{
+  "name": "ripleysnest/uk-postcode-sdlt",
+  "description": "Zero-dependency PHP UK postcode area validator and 2026 SDLT/LBTT/LTT stamp duty calculator.",
+  "type": "library",
+  "license": "MIT",
+  "homepage": "https://askpostcode.co.uk/stamp-duty-calculator",
+  "require": {
+    "php": ">=8.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "RipleysNest\\": "src/"
+    }
+  }
+}
